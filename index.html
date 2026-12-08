@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>HTML + CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="row1">
+      <div class="box1 center-content">
+        <img src="images/newtext.png" class="stretch" />
+      </div>
+      <div class="box2"></div>
+      <div class="box1 center-content">
+      </div>
+    </div>
+    <div class="row2">
+      <div class="box1 clickable1" onclick="showModal()"></div>
+      <div class="box2"></div>
+      <div class="box1"></div>
+    </div>
+    <div class="row1">
+      <div class="box1"></div>
+      <div class="box2 center-content">
+        <img src="images/inventory.png" />
+      </div>
+      <div class="box1 center-content">
+        <img src="images/images-removebg-preview (2).png" class="shrink clickable1 pulse" onclick="showModal2()"/>
+      </div>
+    </div>
+
+
+<div class="modal center-content" id="myModal">
+  <span class="close" onclick="hideModal()">&times;</span>
+ 
+    <!-- REMOVE THE IMAGE && BUILD YOUR LAYOUT HERE -->
+    <div class="modal-body">
+    <div class="row3 center-content" id="row" onclick="">
+      <div class="box3 clickable1" id= "0" onclick="keypadWrong(this)"></div>
+      <div class="box3 clickable1" id= "1" onclick="oneClicked()"></div>
+      <div class="box3 clickable1" id= "2" onclick="keypadWrong(this)"></div>
+      <div class="box3 clickable1" id= "3" onclick="threeClicked()"></div>
+      <div class="box3 clickable1" id= "4" onclick="keypadWrong(this)"></div>
+    </div>
+    <div class="row3">
+      <div class="box3 clickable1" id= "5" onclick="fiveClicked()"></div>
+      <div class="box3 clickable1" id= "6" onclick="keypadWrong(this)"></div>
+      <div class="box3 clickable1" id= "7" onclick="keypadWrong(this)"></div>
+      <div class="box3 clickable1" id= "8" onclick="eightClicked()"></div>
+      <div class="box3 clickable1" id= "9" onclick="keypadWrong(this)"></div>
+    </div>
+  </div>
+  </div>
+</div>
+
+
+
+<div class="modal2 center-content" id="myModal2">
+  <span class="close" onclick="hideModal2()">&times;</span>
+  <div class="modal-body center-content">
+    <!-- REMOVE THE IMAGE && BUILD YOUR LAYOUT HERE -->
+  </div>
+</div>
+
+
+
+
+  </body>
+
+  <audio src="sound/locksound.mp3" type="audio/mp3" id="lockopen" ></audio>
+  <audio src="sound/error.mp3" type="audio/mp3" id="error" ></audio>
+  <audio src="sound/correct.mp3" type="audio/mp3" id="correct" ></audio>
+  <script src="script.js"></script>
+</html>
