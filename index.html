@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Jurassic world escape</title>
+    <title>HTML + CSS</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -27,7 +27,7 @@
         <img src="images/inventory.png" />
       </div>
       <div class="box1 center-content">
-        <img src="images/images-removebg-preview (2).png" class="shrink clickable1 pulse" onclick="showModal2()"/>
+        <img src="images/images-removebg-preview (2).png" class="shrink clickable1 pulse" onclick="showModal2(); unlockKeypad()"/>
       </div>
     </div>
 
@@ -38,18 +38,18 @@
     <!-- REMOVE THE IMAGE && BUILD YOUR LAYOUT HERE -->
     <div class="modal-body">
     <div class="row3 center-content" id="row" onclick="">
-      <div class="box3 clickable1" id= "0" onclick="keypadWrong(this)"></div>
-      <div class="box3 clickable1" id= "1" onclick="oneClicked()"></div>
-      <div class="box3 clickable1" id= "2" onclick="keypadWrong(this)"></div>
-      <div class="box3 clickable1" id= "3" onclick="threeClicked()"></div>
-      <div class="box3 clickable1" id= "4" onclick="keypadWrong(this)"></div>
+      <div class="box3 clickable1 disabled" id= "0" onclick="keypadWrong(this)"></div>
+      <div class="box3 clickable1 disabled" id= "1" onclick="oneClicked()"></div>
+      <div class="box3 clickable1 disabled" id= "2" onclick="keypadWrong(this)"></div>
+      <div class="box3 clickable1 disabled" id= "3" onclick="threeClicked()"></div>
+      <div class="box3 clickable1 disabled" id= "4" onclick="keypadWrong(this)"></div>
     </div>
     <div class="row3">
-      <div class="box3 clickable1" id= "5" onclick="fiveClicked()"></div>
-      <div class="box3 clickable1" id= "6" onclick="keypadWrong(this)"></div>
-      <div class="box3 clickable1" id= "7" onclick="keypadWrong(this)"></div>
-      <div class="box3 clickable1" id= "8" onclick="eightClicked()"></div>
-      <div class="box3 clickable1" id= "9" onclick="keypadWrong(this)"></div>
+      <div class="box3 clickable1 disabled" id= "5" onclick="fiveClicked()"></div>
+      <div class="box3 clickable1 disabled" id= "6" onclick="keypadWrong(this)"></div>
+      <div class="box3 clickable1 disabled" id= "7" onclick="keypadWrong(this)"></div>
+      <div class="box3 clickable1 disabled" id= "8" onclick="eightClicked()"></div>
+      <div class="box3 clickable1 disabled" id= "9" onclick="keypadWrong(this)"></div>
     </div>
   </div>
   </div>
