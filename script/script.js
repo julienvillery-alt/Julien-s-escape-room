@@ -5,6 +5,12 @@ function showModal2() {
   document.getElementById("myModal2").style.display = "flex";
 }
 
+function unlockKeypad() {
+  for (let i = 0; i <= 9; i++) {
+    document.getElementById(i).classList.remove("disabled");
+  }
+}
+
 function hideModal() {
   document.getElementById("myModal").style.display = "none";
 }
@@ -56,7 +62,7 @@ function eightClicked() {
 }
 
 function nextEscapeRoomPage() {
-  window.location.href = "https://c7mjlh.csb.app/";
+  window.location.href = "https://htrzrf.csb.app/";
 }
 
 function keypadRight() {
